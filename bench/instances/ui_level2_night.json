@@ -1,0 +1,253 @@
+{
+ "format": "lunar-bench/1",
+ "name": "ui_level2_night",
+ "tier": "medium",
+ "source": "web app scenario «02 · City Hour», «Evening → Night»",
+ "period": {
+  "name": "Evening → Night"
+ },
+ "start_clock": 1275,
+ "window": 45,
+ "capacity": 10,
+ "city": {
+  "zones": 6,
+  "zone_types": [
+   "business",
+   "residential",
+   "leisure",
+   "residential",
+   "transport",
+   "shopping"
+  ],
+  "nodes": [
+   {
+    "name": "Tech Park",
+    "x": 80,
+    "y": 80
+   },
+   {
+    "name": "Dormitories",
+    "x": 620,
+    "y": 80
+   },
+   {
+    "name": "Park",
+    "x": 80,
+    "y": 252
+   },
+   {
+    "name": "South Quarter",
+    "x": 620,
+    "y": 252
+   },
+   {
+    "name": "Station",
+    "x": 202,
+    "y": 168
+   },
+   {
+    "name": "Market",
+    "x": 504,
+    "y": 168
+   },
+   {
+    "name": "West Gate",
+    "x": 261,
+    "y": 80
+   },
+   {
+    "name": "East Gate",
+    "x": 431,
+    "y": 80
+   },
+   {
+    "name": "West Ramp",
+    "x": 261,
+    "y": 252
+   },
+   {
+    "name": "East Ramp",
+    "x": 431,
+    "y": 252
+   }
+  ],
+  "roads": [
+   {
+    "a": 6,
+    "b": 7,
+    "km": 1,
+    "min": 4,
+    "main": true,
+    "name": "Moon Bridge",
+    "oneway": false,
+    "time_min": 7
+   },
+   {
+    "a": 0,
+    "b": 6,
+    "km": 1,
+    "min": 4,
+    "main": true,
+    "name": "Engineers Street",
+    "oneway": false,
+    "time_min": 7
+   },
+   {
+    "a": 7,
+    "b": 1,
+    "km": 1,
+    "min": 4,
+    "main": true,
+    "name": "University Street",
+    "oneway": false,
+    "time_min": 7
+   },
+   {
+    "a": 2,
+    "b": 8,
+    "km": 0.6,
+    "min": 3,
+    "main": false,
+    "name": "Park Alley",
+    "oneway": false,
+    "time_min": 4
+   },
+   {
+    "a": 8,
+    "b": 9,
+    "km": 0.7,
+    "min": 3,
+    "main": true,
+    "name": "South Bridge",
+    "oneway": false,
+    "time_min": 6
+   },
+   {
+    "a": 9,
+    "b": 3,
+    "km": 0.7,
+    "min": 3,
+    "main": false,
+    "name": "South Street",
+    "oneway": false,
+    "time_min": 4
+   },
+   {
+    "a": 6,
+    "b": 4,
+    "km": 0.45,
+    "min": 2,
+    "main": false,
+    "name": "Station Lane",
+    "oneway": false,
+    "time_min": 2
+   },
+   {
+    "a": 4,
+    "b": 8,
+    "km": 0.5,
+    "min": 2,
+    "main": false,
+    "name": "West Embankment",
+    "oneway": false,
+    "time_min": 2
+   },
+   {
+    "a": 7,
+    "b": 5,
+    "km": 0.6,
+    "min": 3,
+    "main": false,
+    "name": "Trade Ramp",
+    "oneway": false,
+    "time_min": 4
+   },
+   {
+    "a": 5,
+    "b": 9,
+    "km": 0.5,
+    "min": 3,
+    "main": false,
+    "name": "East Embankment",
+    "oneway": false,
+    "time_min": 4
+   },
+   {
+    "a": 0,
+    "b": 2,
+    "km": 1.4,
+    "min": 7,
+    "main": false,
+    "name": "Science Boulevard",
+    "oneway": false,
+    "time_min": 8
+   },
+   {
+    "a": 1,
+    "b": 3,
+    "km": 1.5,
+    "min": 7,
+    "main": false,
+    "name": "Residential Street",
+    "oneway": false,
+    "time_min": 8
+   },
+   {
+    "a": 5,
+    "b": 1,
+    "km": 0.85,
+    "min": 3,
+    "main": false,
+    "name": "Market Street",
+    "oneway": false,
+    "time_min": 4
+   },
+   {
+    "a": 0,
+    "b": 4,
+    "km": 0.8,
+    "min": 3,
+    "main": false,
+    "name": "Station Road",
+    "oneway": false,
+    "time_min": 4
+   }
+  ],
+  "traffic": 0.85,
+  "traffic_rule": "time_min = round(min * (1 + traffic)) on main roads, round(min * (1 + traffic/4)) elsewhere"
+ },
+ "vans": [
+  {
+   "start": 0
+  },
+  {
+   "start": 2
+  },
+  {
+   "start": 4
+  }
+ ],
+ "initial": [
+  40,
+  27,
+  32,
+  28,
+  24,
+  29
+ ],
+ "target": [
+  48,
+  17,
+  26,
+  20,
+  32,
+  37
+ ],
+ "blocks": [
+  {
+   "t": 6,
+   "road": 0,
+   "name": "Moon Bridge"
+  }
+ ]
+}
